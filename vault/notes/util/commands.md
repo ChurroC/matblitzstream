@@ -1,0 +1,16 @@
+
+- Templater: Open insert template model - sync_experiments
+	- syncs the experiment markdown files
+	- though for a new one you need to run it then run again
+- sync_notes
+	- synces to notability notes through google drive
+- Cluster
+	- tail -f churro_job.log
+	- sacct -u charanc2
+	- squeue -u charanc2
+	- sacct -j 425896 --format=JobID,JobName,Start,End,Elapsed
+	- Sync to an from cluster
+		- Local to cluster
+		- This one is syncing local to the cluster
+			- rsync -avz --exclude='.git' --filter=':- /Users/churroc/Personal/code/reservoir_research/.gitignore' /Users/churroc/Personal/code/reservoir_research/ charanc2@lakeshore.acer.uic.edu:/home/charanc2/projects/Reservoir-Research/
+			- -a is archive, -v is verbose, -z is compression

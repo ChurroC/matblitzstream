@@ -1,0 +1,21 @@
+.html-plot {
+  width: 1000px;
+  height: 500px;
+  zoom: 0.585;
+}
+
+img[alt*="#gh-only"] {
+    display: none;
+}
+
+.cm-line:not(.cm-active):has(iframe.html-plot) .cm-link,
+.cm-line:not(.cm-active):has(iframe.html-plot) .cm-url {
+  display: none;
+}
+
+.markdown-rendered li:has(iframe.html-plot) > a,
+.markdown-rendered p:has(iframe.html-plot) > a,
+.markdown-rendered li:has(iframe.html-plot) > .external-link,
+.markdown-rendered p:has(iframe.html-plot) > .external-link {
+  display: none;
+}
